@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Koleksi project terpilih Fahreiza - Frontend Developer profesional. Menampilkan proyek web dan mobile modern.">
+  <title>Project Pilihan | Fahreiza</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Decorative Canvas & Glow Orbs -->
+  <canvas id="bg-canvas" class="background-canvas"></canvas>
+  <div class="bg-glow-orb orb-indigo"></div>
+  <div class="bg-glow-orb orb-cyan"></div>
+
+  <!-- Header Section -->
+  <header class="header scrolled" id="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="nav-logo">
+        <span>FAHREIZA</span><span class="logo-dot"></span>
+      </a>
+      
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html#home" class="nav-link">Beranda</a></li>
+        <li><a href="index.html#about" class="nav-link">Tentang</a></li>
+        <li><a href="index.html#skills" class="nav-link">Keahlian</a></li>
+        <li><a href="education.html" class="nav-link">Pendidikan</a></li>
+        <li><a href="experience.html" class="nav-link">Pengalaman</a></li>
+        <li><a href="projects.html" class="nav-link active">Proyek</a></li>
+        <li><a href="index.html#contact" class="nav-link">Kontak</a></li>
+        <li class="nav-cta"><a href="index.html#contact" class="glowing-btn btn-secondary" style="padding: 0.6rem 1.5rem; font-size: 0.85rem;">Hubungi Saya</a></li>
+      </ul>
+      
+      <div class="mobile-nav-toggle" id="mobile-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main style="padding-top: 5rem;">
+    <!-- Portfolio Projects Section -->
+    <section class="section" id="portfolio" style="padding-top: 4rem;">
+      <div class="container">
+        <div class="section-header reveal revealed">
+          <span class="section-subtitle">Galeri Karya Terbaik</span>
+          <h1 class="section-title">Proyek Pilihan</h1>
+        </div>
+        
+        <!-- Filters -->
+        <div class="portfolio-filters reveal revealed" id="portfolio-filters">
+          <button class="filter-btn active" data-filter="all" id="btn-filter-all">Semua</button>
+          <button class="filter-btn" data-filter="react" id="btn-filter-react">React/Next</button>
+          <button class="filter-btn" data-filter="vanilla" id="btn-filter-vanilla">Web App</button>
+        </div>
+        
+        <!-- Projects Grid -->
+        <div class="projects-grid" id="projects-grid" style="margin-top: 2rem;">
+          <!-- Project Card 1 (React) -->
+          <div class="glass-card project-card reveal revealed" data-category="react">
+            <div class="project-img-container">
+              <img src="assets/project1.png" alt="Air Quality Dashboard">
+              <div class="project-overlay">
+                <a href="https://air-quality-dashboard-sage.vercel.app/" target="_blank" class="project-link-btn" title="Live Demo" id="proj1-demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                <a href="https://github.com/fahrabyf200/air-quality-dashboard" target="_blank" class="project-link-btn" title="GitHub Code" id="proj1-git"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+            <div class="project-details">
+              <div class="project-tags">
+                <span class="project-tag">React</span>
+                <span class="project-tag">TailwindCSS</span>
+                <span class="project-tag">ChartJS</span>
+              </div>
+              <h3 class="project-title">Air Quality Dashboard</h3>
+              <p class="project-desc">
+                Dashboard interaktif premium yang menyajikan data indeks kualitas udara secara real-time, pemantauan polusi udara, serta visualisasi data lingkungan yang dinamis dan modern.
+              </p>
+
+            </div>
+          </div>
+
+          <!-- Project Card 2 (Vanilla JS / Web System) -->
+          <div class="glass-card project-card reveal revealed" data-category="vanilla">
+            <div class="project-img-container">
+              <img src="assets/project3.png" alt="SIBATTA">
+              <div class="project-overlay">
+                <a href="https://github.com/RidhoAnfaal/sibatta.git" target="_blank" class="project-link-btn" title="Live Demo" id="proj3-demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                <a href="https://github.com/RidhoAnfaal/sibatta.git" target="_blank" class="project-link-btn" title="GitHub Code" id="proj3-git"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+            <div class="project-details">
+              <div class="project-tags">
+                <span class="project-tag">PHP</span>
+                <span class="project-tag">Bootstrap</span>
+                <span class="project-tag">MySQL</span>
+              </div>
+              <h3 class="project-title">SIBATTA (Sistem Bebas Tanggungan Tugas Akhir)</h3>
+              <p class="project-desc">
+                Sistem informasi administrasi kelulusan yang dirancang untuk mempermudah mahasiswa dalam memproses verifikasi dan validasi bebas tanggungan tugas akhir secara terintegrasi, cepat, dan transparan.
+              </p>
+      
+            </div>
+          </div>
+
+          <!-- Project Card 3 (Vanilla JS / Web E-Commerce) -->
+          <div class="glass-card project-card reveal revealed" data-category="vanilla">
+            <div class="project-img-container">
+              <img src="assets/project4.png" alt="Fruit Marketplace">
+              <div class="project-overlay">
+                <a href="https://github.com/byhaqii/Fruit-Marketplace" target="_blank" class="project-link-btn" title="Live Demo" id="proj4-demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                <a href="https://github.com/byhaqii/Fruit-Marketplace" target="_blank" class="project-link-btn" title="GitHub Code" id="proj4-git"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+            <div class="project-details">
+              <div class="project-tags">
+                <span class="project-tag">HTML5</span>
+                <span class="project-tag">CSS3</span>
+                <span class="project-tag">JavaScript</span>
+              </div>
+              <h3 class="project-title">Fruit E-Commerce Marketplace</h3>
+              <p class="project-desc">
+                Platform toko buah segar digital premium yang memiliki antarmuka pengguna interaktif, keranjang belanja responsif, pengkategorian buah segar, dan alur belanja yang lancar.
+              </p>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container footer-wrapper">
+      <a href="index.html" class="logo" id="footer-logo">
+        <span>FAHREIZA</span><span class="logo-dot"></span>
+      </a>
+      
+      <div class="social-links">
+        <a href="https://github.com/Fahreiza" target="_blank" class="social-btn" title="GitHub" id="social-git"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/fahreiza01/" target="_blank" class="social-btn" title="LinkedIn" id="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://dribbble.com/fahreiza-taura/" target="_blank" class="social-btn" title="Dribbble" id="social-dribbble"><i class="fa-brands fa-dribbble"></i></a>
+        <a href="https://www.instagram.com/rreyy.__/" target="_blank" class="social-btn" title="Instagram" id="social-insta"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+      
+      <ul class="footer-nav">
+        <li><a href="index.html#home" class="footer-nav-link">Beranda</a></li>
+        <li><a href="index.html#about" class="footer-nav-link">Tentang</a></li>
+        <li><a href="index.html#skills" class="footer-nav-link">Keahlian</a></li>
+        <li><a href="education.html" class="footer-nav-link">Pendidikan</a></li>
+        <li><a href="experience.html" class="footer-nav-link">Pengalaman</a></li>
+        <li><a href="projects.html" class="footer-nav-link">Project</a></li>
+        <li><a href="index.html#contact" class="footer-nav-link">Kontak</a></li>
+      </ul>
+      
+      <div class="copyright">
+        &copy; 2026 <span>FAHREIZA</span>. 
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script File -->
+  <script src="script.js"></script>
+</body>
+</html>

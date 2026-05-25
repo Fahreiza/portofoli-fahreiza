@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Daftar rekam jejak karir pekerjaan dan pengalaman organisasi Fahreiza.">
+  <title>Pengalaman & Organisasi | Fahreiza</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Decorative Canvas & Glow Orbs -->
+  <canvas id="bg-canvas" class="background-canvas"></canvas>
+  <div class="bg-glow-orb orb-indigo"></div>
+  <div class="bg-glow-orb orb-purple"></div>
+
+  <!-- Header Section -->
+  <header class="header scrolled" id="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="nav-logo">
+        <span>FAHREIZA</span><span class="logo-dot"></span>
+      </a>
+      
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html#home" class="nav-link">Beranda</a></li>
+        <li><a href="index.html#about" class="nav-link">Tentang</a></li>
+        <li><a href="index.html#skills" class="nav-link">Keahlian</a></li>
+        <li><a href="education.html" class="nav-link">Pendidikan</a></li>
+        <li><a href="experience.html" class="nav-link active">Pengalaman</a></li>
+        <li><a href="projects.html" class="nav-link">Proyek</a></li>
+        <li><a href="index.html#contact" class="nav-link">Kontak</a></li>
+        <li class="nav-cta"><a href="index.html#contact" class="glowing-btn btn-secondary" style="padding: 0.6rem 1.5rem; font-size: 0.85rem;">Hubungi Saya</a></li>
+      </ul>
+      
+      <div class="mobile-nav-toggle" id="mobile-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main style="padding-top: 5rem;">
+    <!-- Experience & Organization Section -->
+    <section class="section" id="experience" style="padding-top: 4rem;">
+      <div class="container">
+        <div class="section-header reveal revealed">
+          <span class="section-subtitle">Rekam Jejak Karir</span>
+          <h1 class="section-title">Pengalaman & Organisasi</h1>
+        </div>
+        
+        <div class="experience-wrapper" style="margin-top: 2rem;">
+          <!-- Column 1: Work Experience (Timeline Style) -->
+          <div class="experience-column reveal revealed">
+            <h3 class="column-title"><i class="fa-solid fa-briefcase"></i> Pengalaman Kerja</h3>
+            <div class="timeline">
+              
+              <!-- Work Card 1 -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="glass-card timeline-card">
+                  <span class="timeline-date">Juli 2026 - Sekarang</span>
+                  <h4 class="timeline-role">Full Stack Engineer </h4>
+                  <span class="timeline-org">Pt.Tera Kreasi Semesta</span>
+                  <p class="timeline-desc">
+                    Merancang, mengembangkan, dan memelihara aplikasi web menggunakan React.js, Express.js, dan MongoDB, serta mengelola infrastruktur server dan basis data untuk mendukung operasional aplikasi secara efisien dan andal.
+                  </p>
+                </div>
+              </div>
+              <!-- Work Card 2 -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="glass-card timeline-card">
+                  <span class="timeline-date">Jun 2025 - Apr 2026</span>
+                  <h4 class="timeline-role">Event Assistant</h4>
+                  <span class="timeline-org">Pt. Analogi Project Indonesia</span>
+                  <p class="timeline-desc">
+                    Bertanggung jawab dalam mengelola dan menyukseskan acara yang diselenggarakan oleh perusahaan, mulai dari perencanaan, koordinasi tim, hingga evaluasi pasca-acara, guna memastikan kelancaran operasional dan pencapaian tujuan acara.
+                  </p>
+                </div>
+              </div>
+              
+              <!-- Work Card 3 -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="glass-card timeline-card">
+                  <span class="timeline-date">Feb 2022 - Des 2022</span>
+                  <h4 class="timeline-role">Frontend Web Developer Intern</h4>
+                  <span class="timeline-org">PT. Cendana Teknika Utama, Malang</span>
+                  <p class="timeline-desc">
+                    Pengembangan modul antarmuka pengguna menggunakan React dan Bootstrap, melakukan optimalisasi performa web, serta mengubah desain Figma menjadi kode web yang fungsional.
+                  </p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+          
+          <!-- Column 2: Organizational Experience (Selected Project Card Style) -->
+          <div class="experience-column reveal revealed">
+            <h3 class="column-title"><i class="fa-solid fa-users"></i> Pengalaman Organisasi</h3>
+            <div class="org-cards-grid">
+              
+              <!-- Org Card 1: BEM -->
+              <div class="glass-card project-card org-card">
+                <div class="project-img-container" style="height: 160px;">
+                  <img src="assets/org1.png" alt="BEM">
+                  <div class="project-overlay">
+                    <span class="timeline-date" style="color: #fff; font-weight: 700; background: var(--secondary-glow); padding: 0.4rem 1rem; border-radius: 20px; backdrop-filter: var(--glass-blur);">2025 - 2026</span>
+                  </div>
+                </div>
+                <div class="project-details" style="padding: 1.5rem;">
+                  <div class="project-tags" style="margin-bottom: 0.5rem;">
+                    <span class="project-tag" style="font-size: 0.7rem;">BEM</span>
+                    <span class="project-tag" style="font-size: 0.7rem; color: var(--accent); background: rgba(168, 85, 247, 0.08); border-color: rgba(168, 85, 247, 0.15);">Kajian dan Aksi Strategis</span>
+                  </div>
+                  <h4 class="timeline-role" style="font-size: 1.15rem; margin-bottom: 0.25rem;">Wakil Menteri Kajian dan Aksi Strategis</h4>
+                  <span class="timeline-org" style="font-size: 0.85rem; margin-bottom: 0.75rem;">Badan Eksekutif Mahasiswa</span>
+                  <p class="timeline-desc" style="font-size: 0.85rem; line-height: 1.6; margin-bottom: 1rem;">
+                    Melakukan kajian terhadap isu-isu sosial-politik, merumuskan rekomendasi analisis kebijakan publik, serta mengoordinasikan gerakan aksi kemahasiswaan secara dinamis dan terstruktur.
+                  </p>
+                  <a href="org-bem.html" class="project-learn-more" style="display: inline-flex; align-items: center; gap: 0.5rem; color: var(--secondary); font-weight: 700; font-size: 0.85rem;">
+                    <span>Selengkapnya</span> <i class="fa-solid fa-arrow-right-long"></i>
+                  </a>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container footer-wrapper">
+      <a href="index.html" class="logo" id="footer-logo">
+        <span>FAHREIZA</span><span class="logo-dot"></span>
+      </a>
+      
+      <div class="social-links">
+        <a href="https://github.com/Fahreiza" target="_blank" class="social-btn" title="GitHub" id="social-git"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/fahreiza01/" target="_blank" class="social-btn" title="LinkedIn" id="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://dribbble.com/fahreiza-taura/" target="_blank" class="social-btn" title="Dribbble" id="social-dribbble"><i class="fa-brands fa-dribbble"></i></a>
+        <a href="https://www.instagram.com/rreyy.__/" target="_blank" class="social-btn" title="Instagram" id="social-insta"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+      
+      <ul class="footer-nav">
+        <li><a href="index.html#home" class="footer-nav-link">Beranda</a></li>
+        <li><a href="index.html#about" class="footer-nav-link">Tentang</a></li>
+        <li><a href="index.html#skills" class="footer-nav-link">Keahlian</a></li>
+        <li><a href="education.html" class="footer-nav-link">Pendidikan</a></li>
+        <li><a href="experience.html" class="footer-nav-link">Pengalaman</a></li>
+        <li><a href="projects.html" class="footer-nav-link">Proyek</a></li>
+        <li><a href="index.html#contact" class="footer-nav-link">Kontak</a></li>
+      </ul>
+      
+      <div class="copyright">
+        &copy; 2026 <span>FAHREIZA</span>. 
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script File -->
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Riwayat dan latar belakang pendidikan formal Fahreiza - Frontend Developer.">
+  <title>Pendidikan | Fahreiza</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Decorative Canvas & Glow Orbs -->
+  <canvas id="bg-canvas" class="background-canvas"></canvas>
+  <div class="bg-glow-orb orb-indigo"></div>
+  <div class="bg-glow-orb orb-purple"></div>
+
+  <!-- Header Section -->
+  <header class="header scrolled" id="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="nav-logo">
+        <span>FAHREIZA</span><span class="logo-dot"></span>
+      </a>
+      
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html#home" class="nav-link">Beranda</a></li>
+        <li><a href="index.html#about" class="nav-link">Tentang</a></li>
+        <li><a href="index.html#skills" class="nav-link">Keahlian</a></li>
+        <li><a href="education.html" class="nav-link active">Pendidikan</a></li>
+        <li><a href="experience.html" class="nav-link">Pengalaman</a></li>
+        <li><a href="projects.html" class="nav-link">Proyek</a></li>
+        <li><a href="index.html#contact" class="nav-link">Kontak</a></li>
+        <li class="nav-cta"><a href="index.html#contact" class="glowing-btn btn-secondary" style="padding: 0.6rem 1.5rem; font-size: 0.85rem;">Hubungi Saya</a></li>
+      </ul>
+      
+      <div class="mobile-nav-toggle" id="mobile-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main style="padding-top: 5rem;">
+    <!-- Education Section -->
+    <section class="section" id="education" style="padding-top: 4rem;">
+      <div class="container" style="max-width: 800px;">
+        <div class="section-header reveal revealed">
+          <span class="section-subtitle">Latar Belakang Akademik</span>
+          <h1 class="section-title">Riwayat Pendidikan</h1>
+        </div>
+        
+        <div class="timeline education-timeline">
+          <!-- College Entry -->
+          <div class="timeline-item reveal revealed">
+            <div class="timeline-dot secondary-dot"></div>
+            <div class="glass-card timeline-card">
+              <span class="timeline-date">2023 - Sekarang</span>
+              <h3 class="timeline-role">Teknik Informatika</h3>
+              <span class="timeline-org">Politeknik Negeri Malang, Jawa Timur</span>
+              <p class="timeline-desc">
+                Fokus studi pada rekayasa perangkat lunak, pengembangan web (*frontend & backend development*), struktur data, algoritma, serta manajemen basis data. Aktif berkontribusi dalam riset pemrograman web mandiri dan terlibat aktif sebagai pengurus Badan Eksekutif Mahasiswa (BEM) bidang Kajian dan Aksi Strategis.
+              </p>
+            </div>
+          </div>
+          
+          <!-- High School Entry -->
+          <div class="timeline-item reveal revealed" style="margin-top: 1rem;">
+            <div class="timeline-dot accent-dot"></div>
+            <div class="glass-card timeline-card">
+              <span class="timeline-date date-accent">2020 - 2023</span>
+              <h3 class="timeline-role">RPL (Rekayasa Perangkat Lunak)</h3>
+              <span class="timeline-org">SMKN 4 Malang, Jawa Timur</span>
+              <p class="timeline-desc">
+                Mempelajari dasar-dasar pemrograman, pengembangan perangkat lunak, basis data, serta manajemen proyek.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container footer-wrapper">
+      <a href="index.html" class="logo" id="footer-logo">
+        <span>FAHREIZA</span><span class="logo-dot"></span>
+      </a>
+      
+      <div class="social-links">
+        <a href="https://github.com/Fahreiza" target="_blank" class="social-btn" title="GitHub" id="social-git"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/fahreiza01/" target="_blank" class="social-btn" title="LinkedIn" id="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://dribbble.com/fahreiza-taura/" target="_blank" class="social-btn" title="Dribbble" id="social-dribbble"><i class="fa-brands fa-dribbble"></i></a>
+        <a href="https://www.instagram.com/rreyy.__/" target="_blank" class="social-btn" title="Instagram" id="social-insta"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+      
+      <ul class="footer-nav">
+        <li><a href="index.html#home" class="footer-nav-link">Beranda</a></li>
+        <li><a href="index.html#about" class="footer-nav-link">Tentang</a></li>
+        <li><a href="index.html#skills" class="footer-nav-link">Keahlian</a></li>
+        <li><a href="education.html" class="footer-nav-link">Pendidikan</a></li>
+        <li><a href="experience.html" class="footer-nav-link">Pengalaman</a></li>
+        <li><a href="projects.html" class="footer-nav-link">Proyek</a></li>
+        <li><a href="index.html#contact" class="footer-nav-link">Kontak</a></li>
+      </ul>
+      
+      <div class="copyright">
+        &copy; 2026 <span>FAHREIZA</span>. 
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script File -->
+  <script src="script.js"></script>
+</body>
+</html>
