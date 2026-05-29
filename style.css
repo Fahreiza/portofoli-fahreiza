@@ -1037,6 +1037,20 @@ button, input, textarea {
   gap: 2rem;
 }
 
+.contact-methods-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  width: 100%;
+}
+
+@media (max-width: 900px) {
+  .contact-methods-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+}
+
 .contact-method-card {
   display: flex;
   align-items: center;

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Resume resmi Fahreiza Taura Muhammadani - Frontend & Full Stack Engineer. Lihat pengalaman kerja, organisasi, pendidikan, dan keahlian teknis.">
+  <title>Curriculum Vitae | Fahreiza</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <style>
+    /* CV Page Custom Grid and Adjustments */
+    .cv-grid {
+      display: grid;
+      grid-template-columns: 0.7fr 1.3fr;
+      gap: 3rem;
+      align-items: start;
+    }
+    
+    .cv-section-title {
+      font-family: var(--font-heading);
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: #fff;
+      border-bottom: 2px solid var(--glass-border);
+      padding-bottom: 0.5rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    
+    .cv-section-title i {
+      color: var(--secondary);
+    }
+    
+    .cv-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+    
+    .cv-item {
+      position: relative;
+      padding-left: 1.5rem;
+      border-left: 2px solid var(--glass-border);
+    }
+    
+    .cv-item::before {
+      content: '';
+      position: absolute;
+      left: -6px;
+      top: 0.35rem;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--secondary);
+      box-shadow: 0 0 8px var(--secondary);
+    }
+    
+    .cv-item.accent-node::before {
+      background: var(--accent);
+      box-shadow: 0 0 8px var(--accent-glow);
+    }
+    
+    .cv-meta {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--secondary);
+      text-transform: uppercase;
+      margin-bottom: 0.25rem;
+      display: block;
+    }
+    
+    .cv-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 0.25rem;
+    }
+    
+    .cv-sub {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      font-weight: 600;
+      display: block;
+      margin-bottom: 0.75rem;
+    }
+    
+    .cv-desc {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+    
+    .cv-sidebar-info {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+    
+    .cv-info-link {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      transition: var(--transition-fast);
+    }
+    
+    .cv-info-link:hover {
+      color: #fff;
+    }
+    
+    .cv-info-link i {
+      color: var(--secondary);
+      width: 18px;
+    }
+    
+    @media (max-width: 900px) {
+      .cv-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background Decorative Canvas & Glow Orbs -->
+  <canvas id="bg-canvas" class="background-canvas"></canvas>
+  <div class="bg-glow-orb orb-indigo"></div>
+  <div class="bg-glow-orb orb-purple"></div>
+
+  <!-- Header Section -->
+  <header class="header scrolled" id="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="nav-logo">
+        <span>FAHREIZA</span><span class="logo-dot"></span>
+      </a>
+      
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html#home" class="nav-link">Beranda</a></li>
+        <li><a href="education.html" class="nav-link">Pendidikan</a></li>
+        <li><a href="experience.html" class="nav-link">Pengalaman</a></li>
+        <li><a href="projects.html" class="nav-link">Project</a></li>
+        <li><a href="cv.html" class="nav-link active">CV</a></li>
+        <li><a href="index.html#contact" class="nav-link">Kontak</a></li>
+        <li class="nav-cta"><a href="index.html#contact" class="glowing-btn btn-secondary" style="padding: 0.6rem 1.5rem; font-size: 0.85rem;">Hubungi Saya</a></li>
+      </ul>
+      
+      <div class="mobile-nav-toggle" id="mobile-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main style="padding-top: 5rem;">
+    <!-- CV Section -->
+    <section class="section" id="cv" style="padding-top: 4rem;">
+      <div class="container">
+        
+        <!-- Header Title and PDF Download Button -->
+        <div class="section-header reveal" style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 1rem; margin-bottom: 4rem;">
+          <span class="section-subtitle">Kualifikasi Profesional</span>
+          <h1 class="section-title">Curriculum Vitae</h1>
+          <a href="assets/CV-Fahreiza Taura Muhammadani (1).pdf" download="CV_Fahreiza_Taura_Muhammadani.pdf" class="glowing-btn" style="padding: 0.8rem 2rem; font-size: 0.9rem; margin-top: 1rem;">
+            <i class="fa-solid fa-download"></i> Unduh PDF CV
+          </a>
+        </div>
+        
+        <!-- Interactive HTML Resume Grid -->
+        <div class="cv-grid reveal">
+          
+          <!-- Column 1: Sidebar Information -->
+          <div class="glass-card" style="padding: 2.5rem; height: 100%;">
+            <!-- Avatar centered -->
+            <div style="display: flex; flex-direction: column; align-items: center; text-align: center; margin-bottom: 2.5rem; border-bottom: 1px solid var(--glass-border); padding-bottom: 2rem;">
+              <div style="width: 140px; height: 140px; border-radius: 50%; overflow: hidden; border: 3px solid rgba(255,255,255,0.08); box-shadow: 0 5px 15px rgba(0,0,0,0.3); margin-bottom: 1.25rem; background: var(--bg-secondary);">
+                <img src="assets/profile.png" alt="Fahreiza" style="width: 100%; height: 100%; object-fit: cover;">
+              </div>
+              <h2 style="font-family: var(--font-heading); font-size: 1.4rem; font-weight: 800; color: #fff; margin-bottom: 0.25rem;">Fahreiza T. M.</h2>
+              <span style="font-size: 0.85rem; font-weight: 700; color: var(--secondary); text-transform: uppercase; letter-spacing: 1px;">Full Stack Engineer</span>
+            </div>
+            
+            <!-- Contact Info -->
+            <div class="cv-sidebar-info">
+              <h3 class="cv-section-title"><i class="fa-solid fa-address-card"></i> Info Kontak</h3>
+              <a href="mailto:fahreiza.dev@gmail.com" class="cv-info-link"><i class="fa-solid fa-envelope"></i> fahreiza.dev@gmail.com</a>
+              <a href="https://www.linkedin.com/in/fahreiza01/" target="_blank" class="cv-info-link"><i class="fa-brands fa-linkedin"></i> LinkedIn Profile</a>
+              <a href="https://github.com/Fahreiza" target="_blank" class="cv-info-link"><i class="fa-brands fa-github"></i> GitHub Code</a>
+              <span class="cv-info-link"><i class="fa-solid fa-location-dot"></i> Malang, Jawa Timur</span>
+            </div>
+            
+            <!-- Skills Sidebar -->
+            <div>
+              <h3 class="cv-section-title"><i class="fa-solid fa-cubes"></i> Core Skillset</h3>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem;">
+                <span class="project-tag">HTML5 & CSS3</span>
+                <span class="project-tag">JavaScript (ES6+)</span>
+                <span class="project-tag">React.js</span>
+                <span class="project-tag">Next.js</span>
+                <span class="project-tag">Express.js</span>
+                <span class="project-tag">Node.js</span>
+                <span class="project-tag">MongoDB</span>
+                <span class="project-tag">PHP & MySQL</span>
+                <span class="project-tag">Bootstrap / Tailwind</span>
+                <span class="project-tag">Git / GitHub</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Column 2: Main Timeline Content -->
+          <div class="glass-card" style="padding: 3rem;">
+            
+            <!-- Professional Summary -->
+            <div style="margin-bottom: 3rem;">
+              <h3 class="cv-section-title" style="border-bottom: 2px solid var(--secondary);"><i class="fa-solid fa-user-tie"></i> Ringkasan Profil</h3>
+              <p class="cv-desc" style="font-size: 0.95rem; line-height: 1.8;">
+                Saya adalah seorang <strong>Frontend & Full Stack Engineer</strong> yang berdedikasi tinggi dalam merancang, mengembangkan, dan memelihara aplikasi web modern berkinerja tinggi. Memiliki fondasi teknis yang kuat di ekosistem MERN (MongoDB, Express, React, Node.js) dan arsitektur database modern, dipadukan dengan pengalaman kepemimpinan taktis di organisasi kemahasiswaan tingkat tinggi.
+              </p>
+            </div>
+            
+            <!-- Work Experience Timeline -->
+            <div style="margin-bottom: 3rem;">
+              <h3 class="cv-section-title"><i class="fa-solid fa-briefcase"></i> Pengalaman Kerja</h3>
+              <div class="cv-list">
+                <!-- Job 1 -->
+                <div class="cv-item">
+                  <span class="cv-meta">Juli 2026 - Sekarang</span>
+                  <h4 class="cv-title">Full Stack Engineer</h4>
+                  <span class="cv-sub">PT. Tera Kreasi Semesta</span>
+                  <p class="cv-desc">
+                    Merancang, mengembangkan, dan memelihara aplikasi web menggunakan React.js, Express.js, dan MongoDB. Mengelola infrastruktur server, optimasi basis data, serta menjamin stabilitas dan keandalan sistem aplikasi.
+                  </p>
+                </div>
+                <!-- Job 2 -->
+                <div class="cv-item">
+                  <span class="cv-meta">Juni 2025 - April 2026</span>
+                  <h4 class="cv-title">Event Assistant</h4>
+                  <span class="cv-sub">PT. Analogi Project Indonesia</span>
+                  <p class="cv-desc">
+                    Mengoordinasikan kelancaran pelaksanaan berbagai acara korporat berskala besar, mengelola tim operasional lapangan, serta merancang visual promosi dan publikasi acara.
+                  </p>
+                </div>
+                <!-- Job 3 -->
+                <div class="cv-item">
+                  <span class="cv-meta">Februari 2022 - Desember 2022</span>
+                  <h4 class="cv-title">Frontend Web Developer Intern</h4>
+                  <span class="cv-sub">PT. Cendana Teknika Utama</span>
+                  <p class="cv-desc">
+                    Membangun modul antarmuka pengguna berbasis web menggunakan React.js, melakukan optimalisasi performa web client, serta berkolaborasi aktif dengan tim designer Figma.
+                  </p>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Organization Experience -->
+            <div style="margin-bottom: 3rem;">
+              <h3 class="cv-section-title" style="border-color: var(--accent);"><i class="fa-solid fa-users"></i> Organisasi</h3>
+              <div class="cv-list">
+                <div class="cv-item accent-node">
+                  <span class="cv-meta" style="color: var(--accent);">2025 - 2026</span>
+                  <h4 class="cv-title">Wakil Menteri Kajian dan Aksi Strategis</h4>
+                  <span class="cv-sub">Badan Eksekutif Mahasiswa (BEM) POLINEMA</span>
+                  <p class="cv-desc">
+                    Memimpin penyusunan draf telaah kritis kebijakan publik, merancang riset akademik ekonomi kerakyatan, menggelar diskusi publik, dan mengoordinasikan gerakan mahasiswa yang intelektual dan terstruktur.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Education Timeline -->
+            <div>
+              <h3 class="cv-section-title"><i class="fa-solid fa-graduation-cap"></i> Pendidikan</h3>
+              <div class="cv-list">
+                <!-- Edu 1 -->
+                <div class="cv-item">
+                  <span class="cv-meta">2023 - Sekarang</span>
+                  <h4 class="cv-title">Teknik Informatika (D4)</h4>
+                  <span class="cv-sub">Politeknik Negeri Malang</span>
+                  <p class="cv-desc">
+                    Fokus studi Rekayasa Perangkat Lunak, Struktur Data & Algoritma, Basis Data, Pemrograman Berorientasi Objek, dan Pengembangan Web Modern.
+                  </p>
+                </div>
+                <!-- Edu 2 -->
+                <div class="cv-item">
+                  <span class="cv-meta">2020 - 2023</span>
+                  <h4 class="cv-title">Rekayasa Perangkat Lunak (RPL)</h4>
+                  <span class="cv-sub">SMKN 4 Malang</span>
+                  <p class="cv-desc">
+                    Mempelajari dasar-dasar pemrograman, manajemen basis data relasional (SQL), serta pengembangan aplikasi desktop dan web sederhana.
+                  </p>
+                </div>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container footer-wrapper">
+      <a href="index.html" class="logo" id="footer-logo">
+        <span>FAHREIZA</span><span class="logo-dot"></span>
+      </a>
+      
+      <div class="social-links">
+        <a href="https://github.com/Fahreiza" target="_blank" class="social-btn" title="GitHub" id="social-git"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/fahreiza01/" target="_blank" class="social-btn" title="LinkedIn" id="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://dribbble.com/fahreiza-taura/" target="_blank" class="social-btn" title="Dribbble" id="social-dribbble"><i class="fa-brands fa-dribbble"></i></a>
+        <a href="https://www.instagram.com/rreyy.__/" target="_blank" class="social-btn" title="Instagram" id="social-insta"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+      
+      <ul class="footer-nav">
+        <li><a href="index.html#home" class="footer-nav-link">Beranda</a></li>
+        <li><a href="index.html#about" class="footer-nav-link">Tentang</a></li>
+        <li><a href="index.html#skills" class="footer-nav-link">Keahlian</a></li>
+        <li><a href="education.html" class="footer-nav-link">Pendidikan</a></li>
+        <li><a href="experience.html" class="footer-nav-link">Pengalaman</a></li>
+        <li><a href="projects.html" class="footer-nav-link">Project</a></li>
+        <li><a href="cv.html" class="footer-nav-link">CV</a></li>
+        <li><a href="index.html#contact" class="footer-nav-link">Kontak</a></li>
+      </ul>
+      
+      <div class="copyright">
+        &copy; 2026 <span>FAHREIZA</span>.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script File -->
+  <script src="script.js"></script>
+</body>
+</html>
