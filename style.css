@@ -13,28 +13,37 @@
   --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 
   /* Color Palette (Deep Cyber Dark Theme) */
-  --bg-primary: #030712;      /* Deepest Space */
-  --bg-secondary: #0b0f19;    /* Deep Galactic Blue */
-  --bg-tertiary: #111827;     /* Slate Dark */
-  
-  --primary: #6366f1;         /* Indigo Neon */
+  --bg-primary: #030712;
+  /* Deepest Space */
+  --bg-secondary: #0b0f19;
+  /* Deep Galactic Blue */
+  --bg-tertiary: #111827;
+  /* Slate Dark */
+
+  --primary: #6366f1;
+  /* Indigo Neon */
   --primary-glow: rgba(99, 102, 241, 0.4);
-  --secondary: #06b6d4;       /* Cyan Cyber */
+  --secondary: #06b6d4;
+  /* Cyan Cyber */
   --secondary-glow: rgba(6, 182, 212, 0.4);
-  --accent: #a855f7;          /* Purple Laser */
+  --accent: #a855f7;
+  /* Purple Laser */
   --accent-glow: rgba(168, 85, 247, 0.4);
-  
-  --text-primary: #f3f4f6;    /* Off-white */
-  --text-secondary: #9ca3af;  /* Cool Gray */
-  --text-muted: #6b7280;     /* Muted Gray */
-  
+
+  --text-primary: #f3f4f6;
+  /* Off-white */
+  --text-secondary: #9ca3af;
+  /* Cool Gray */
+  --text-muted: #6b7280;
+  /* Muted Gray */
+
   /* Glassmorphism Specs */
   --glass-bg: rgba(11, 15, 25, 0.65);
   --glass-bg-hover: rgba(17, 24, 39, 0.8);
   --glass-border: rgba(255, 255, 255, 0.07);
   --glass-border-glow: rgba(99, 102, 241, 0.3);
   --glass-blur: blur(16px);
-  
+
   /* Transitions */
   --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
   --transition-normal: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
@@ -44,7 +53,9 @@
 /* -----------------------------------------
    2. Global Reset & Scrollbars
    ----------------------------------------- */
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -94,7 +105,9 @@ a {
   transition: var(--transition-fast);
 }
 
-button, input, textarea {
+button,
+input,
+textarea {
   font-family: inherit;
   background: none;
   border: none;
@@ -160,9 +173,11 @@ button, input, textarea {
   0% {
     transform: translate(0, 0) scale(1);
   }
+
   50% {
     transform: translate(80px, 40px) scale(1.1);
   }
+
   100% {
     transform: translate(-40px, -60px) scale(0.95);
   }
@@ -354,7 +369,8 @@ button, input, textarea {
   padding: 0.5rem 0;
 }
 
-.nav-link:hover, .nav-link.active {
+.nav-link:hover,
+.nav-link.active {
   color: #fff;
 }
 
@@ -370,7 +386,8 @@ button, input, textarea {
   border-radius: 2px;
 }
 
-.nav-link:hover::after, .nav-link.active::after {
+.nav-link:hover::after,
+.nav-link.active::after {
   width: 100%;
 }
 
@@ -490,8 +507,15 @@ button, input, textarea {
 }
 
 @keyframes blink {
-  from, to { border-color: transparent }
-  50% { border-color: var(--secondary); }
+
+  from,
+  to {
+    border-color: transparent
+  }
+
+  50% {
+    border-color: var(--secondary);
+  }
 }
 
 .hero-desc {
@@ -582,18 +606,35 @@ button, input, textarea {
 }
 
 @keyframes rotate-clockwise {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 @keyframes rotate-counter-clockwise {
-  from { transform: rotate(360deg); }
-  to { transform: rotate(0deg); }
+  from {
+    transform: rotate(360deg);
+  }
+
+  to {
+    transform: rotate(0deg);
+  }
 }
 
 @keyframes pulse-slow {
-  from { transform: scale(0.95); opacity: 0.7; }
-  to { transform: scale(1.05); opacity: 1; }
+  from {
+    transform: scale(0.95);
+    opacity: 0.7;
+  }
+
+  to {
+    transform: scale(1.05);
+    opacity: 1;
+  }
 }
 
 /* Scroll indicator */
@@ -635,9 +676,20 @@ button, input, textarea {
 }
 
 @keyframes scroll-wheel {
-  0% { top: 8px; opacity: 1; }
-  50% { top: 18px; opacity: 0.4; }
-  100% { top: 8px; opacity: 1; }
+  0% {
+    top: 8px;
+    opacity: 1;
+  }
+
+  50% {
+    top: 18px;
+    opacity: 0.4;
+  }
+
+  100% {
+    top: 8px;
+    opacity: 1;
+  }
 }
 
 /* -----------------------------------------
@@ -795,7 +847,8 @@ button, input, textarea {
 .skill-bar-fill {
   height: 100%;
   border-radius: 3px;
-  width: 0%; /* Populated by JS */
+  width: 0%;
+  /* Populated by JS */
   background: var(--primary);
   box-shadow: 0 0 10px var(--primary-glow);
   transition: width 1.5s cubic-bezier(0.1, 0.8, 0.25, 1);
@@ -1148,8 +1201,8 @@ textarea.form-control {
 }
 
 /* Floating label effect */
-.form-control:focus ~ .form-label,
-.form-control:not(:placeholder-shown) ~ .form-label {
+.form-control:focus~.form-label,
+.form-control:not(:placeholder-shown)~.form-label {
   transform: translate(-0.25rem, -1.6rem);
   font-size: 0.75rem;
   color: var(--secondary);
@@ -1199,8 +1252,15 @@ textarea.form-control {
 }
 
 @keyframes scale-up {
-  from { transform: scale(0.5); opacity: 0; }
-  to { transform: scale(1); opacity: 1; }
+  from {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
 }
 
 .success-title {
@@ -1294,16 +1354,16 @@ textarea.form-control {
   .hero-title {
     font-size: 3.75rem;
   }
-  
+
   .avatar-container {
     width: 320px;
     height: 320px;
   }
-  
+
   .skills-grid {
     grid-template-columns: repeat(2, 1fr);
   }
-  
+
   .contact-wrapper {
     grid-template-columns: 1fr;
     gap: 4rem;
@@ -1344,11 +1404,11 @@ textarea.form-control {
   .mobile-nav-toggle.active span:nth-child(1) {
     transform: rotate(45deg) translate(5px, 6px);
   }
-  
+
   .mobile-nav-toggle.active span:nth-child(2) {
     opacity: 0;
   }
-  
+
   .mobile-nav-toggle.active span:nth-child(3) {
     transform: rotate(-45deg) translate(5px, -6px);
   }
@@ -1363,7 +1423,7 @@ textarea.form-control {
     gap: 4rem;
     text-align: center;
   }
-  
+
   .hero-content {
     align-items: center;
   }
@@ -1398,7 +1458,7 @@ textarea.form-control {
     grid-template-columns: 1fr;
     gap: 0;
   }
-  
+
   .contact-form-container {
     padding: 2rem;
   }
@@ -1422,7 +1482,8 @@ textarea.form-control {
     gap: 1rem;
   }
 
-  .glowing-btn, .btn-secondary {
+  .glowing-btn,
+  .btn-secondary {
     width: 100%;
   }
 
@@ -1504,7 +1565,8 @@ textarea.form-control {
 
 .timeline-dot {
   position: absolute;
-  left: calc(-2rem - 6px); /* Centers dot perfectly on the border line */
+  left: calc(-2rem - 6px);
+  /* Centers dot perfectly on the border line */
   top: 2rem;
   width: 10px;
   height: 10px;
@@ -1654,35 +1716,36 @@ textarea.form-control {
 
 /* Specific Media Query Overrides for Mobile devices (max-width: 480px) */
 @media (max-width: 480px) {
+
   /* Tighten timeline layouts */
   .timeline {
     padding-left: 1.5rem;
     margin-left: 0.2rem;
     gap: 2rem;
   }
-  
+
   .timeline-card {
     padding: 1.5rem 1.25rem;
   }
-  
+
   .timeline-dot {
     left: calc(-1.5rem - 6px);
   }
-  
+
   /* Skills page padding reduction */
   .skills-category {
     padding: 2rem 1.5rem;
   }
-  
+
   /* BEM Detail Page Responsive Adjustments */
   .org-banner-container {
     height: 200px;
   }
-  
+
   .org-content-card {
     padding: 1.5rem 1.25rem;
   }
-  
+
   .brief-stats-grid {
     grid-template-columns: 1fr;
     gap: 1.25rem;
@@ -1704,6 +1767,7 @@ textarea.form-control {
   .section-title {
     font-size: 2.25rem !important;
   }
+
   .org-subtitle {
     font-size: 1.25rem;
   }
@@ -1713,9 +1777,11 @@ textarea.form-control {
   .section-title {
     font-size: 1.85rem !important;
   }
+
   .org-subtitle {
     font-size: 1.1rem;
   }
+
   /* Slide-out Mobile Menu Styling Enhancement */
   .nav-menu {
     background: linear-gradient(135deg, rgba(11, 15, 25, 0.98), rgba(3, 7, 18, 0.99)) !important;
@@ -1774,7 +1840,7 @@ textarea.form-control {
   .desktop-only-avatar {
     display: none !important;
   }
-  
+
   .mobile-only-avatar {
     display: flex !important;
     justify-content: center;
@@ -1787,11 +1853,11 @@ textarea.form-control {
     width: 260px;
     height: 260px;
   }
-  
+
   .hero-graphic {
     order: initial !important;
   }
-  
+
   .scroll-indicator {
     display: none !important;
   }
@@ -1803,5 +1869,3 @@ textarea.form-control {
     height: 220px;
   }
 }
-
-
